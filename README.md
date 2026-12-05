@@ -94,6 +94,13 @@ The examples are organized by week and focus on implementing and applying fundam
 - DFS path reconstruction
 - Strongly connected components and bridge finding
 
+### Week 12: Disjoint Sets and Minimum Spanning Trees
+
+- Disjoint Set Union with path compression and union by rank
+- Connectivity queries between vertices
+- Kruskal's minimum spanning tree algorithm
+- Prim's minimum spanning tree algorithm
+
 ## Requirements
 
 - A C++ compiler with C++11 support or newer
