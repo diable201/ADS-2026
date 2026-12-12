@@ -101,6 +101,12 @@ The examples are organized by week and focus on implementing and applying fundam
 - Kruskal's minimum spanning tree algorithm
 - Prim's minimum spanning tree algorithm
 
+### Week 13: Shortest Paths
+
+- Dijkstra's algorithm with shortest-path reconstruction
+- Bellman–Ford algorithm and negative-cycle detection
+- Floyd–Warshall all-pairs shortest paths
+
 ## Requirements
 
 - A C++ compiler with C++11 support or newer
