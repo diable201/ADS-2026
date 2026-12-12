@@ -18,3 +18,27 @@ Both programs read `n` followed by `n` integers from standard input.
 `02_count_inversions.cpp` prints the number of inversions. The count uses
 `long long` because an array can contain more inversions than fit in a regular
 `int`.
+
+## Examples
+
+### `01_merge_sort.cpp`
+
+Input:
+
+    6
+    5 1 4 2 8 3
+
+Output:
+
+    1 2 3 4 5 8
+
+### `02_count_inversions.cpp`
+
+Input:
+
+    5
+    2 4 1 3 5
+
+Output:
+
+    3

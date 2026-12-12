@@ -26,3 +26,59 @@ not compiled as a standalone executable.
 
 The heap operations use the standard array representation: for a node at index
 `i`, the children are at `2 * i + 1` and `2 * i + 2`.
+
+## Examples
+
+### `01_min_heap.cpp`
+
+Input:
+
+    4
+    4 1 7 2
+
+Output:
+
+    Inserted 4, heap is now:
+    4
+    Inserted 1, heap is now:
+    1
+    4
+    Inserted 7, heap is now:
+    1
+    4
+    7
+    Inserted 2, heap is now:
+    1
+    2
+    7
+    4
+    1 2 4 7
+
+Each heap element is printed on its own line during insertion.
+
+### `02_k_largest.cpp`
+
+Input:
+
+    6 3
+    1 9 4 7 2 8
+
+Output:
+
+    7 8 9
+
+### `03_build_heap.cpp`
+
+Input:
+
+    5
+    4 1 7 2 3
+
+Output:
+
+    1 2 7 4 3
+
+### `04_max_heap.cpp`
+
+Input/Output: not applicable; this file defines a `MaxHeap` class but has no
+`main` function, so it does not run as a standalone program.

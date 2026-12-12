@@ -2,7 +2,7 @@
 
 This repository contains C++ practice solutions for the Algorithms and Data Structures course at KBTU.
 
-The examples are organized by week and focus on implementing and applying fundamental algorithms and data structures. Each `.cpp` file is a standalone program with its own `main` function.
+The examples are organized by week and focus on implementing and applying fundamental algorithms and data structures. Most `.cpp` files are standalone programs with their own `main` function; individual week READMEs note exceptions.
 
 ## Repository Structure
 
@@ -109,7 +109,7 @@ The examples are organized by week and focus on implementing and applying fundam
 
 ## Requirements
 
-- A C++ compiler with C++11 support or newer
+- A C++ compiler with C++17 support or newer
 - Standard C++ library
 
 The examples can be compiled with `g++` or `clang++`.
@@ -119,7 +119,7 @@ The examples can be compiled with `g++` or `clang++`.
 Compile any source file from the repository:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -pedantic week1/1.cpp -o gcd
+g++ -std=c++17 -Wall -Wextra -pedantic week1/01_gcd.cpp -o gcd
 ```
 
 Run the resulting program:
@@ -128,7 +128,9 @@ Run the resulting program:
 ./gcd
 ```
 
-Most programs expect input from standard input. For example, `week1/1.cpp` reads two integers and prints their greatest common divisor:
+Programs that read from standard input document their input format in the
+corresponding weekly README; some examples use hard-coded values instead. For
+example, `week1/01_gcd.cpp` reads two integers and prints their greatest common divisor:
 
 ```bash
 echo "48 18" | ./gcd

@@ -45,7 +45,7 @@ int main() {
         cin >> e.x >> e.y >> e.w;
         edges.push_back(e);
     }
-    sort(edges.begin(), edges.end(), cmp); // the ligthest edges first
+    sort(edges.begin(), edges.end(), cmp); // the lightest edges first
     for (int v = 1; v <= n; v++)
         p[v] = v;
     long long total = 0;

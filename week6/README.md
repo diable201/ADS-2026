@@ -22,3 +22,16 @@ For example:
 All implementations sort in ascending order. Bubble sort and the two
 quicksort implementations are included to compare different sorting
 strategies, while `std::sort` provides the standard-library solution.
+
+## Input/Output Example
+
+The following input and output apply to all five programs listed above.
+
+Input:
+
+    6
+    5 1 4 2 8 3
+
+Output:
+
+    1 2 3 4 5 8

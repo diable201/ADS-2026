@@ -28,3 +28,55 @@ Input and output:
 The Rabin–Karp example compares the pattern hash with normalized substring
 hashes instead of comparing every substring character by character. As with
 any single-hash approach, hash collisions are theoretically possible.
+
+## Examples
+
+### `01_string_hash.cpp`
+
+Input:
+
+    2
+    abc
+    ab
+
+Output:
+
+    abc 86198
+    ab 2939
+
+### `02_equal_strings.cpp`
+
+Input:
+
+    4
+    cat
+    dog
+    cat
+    cat
+
+Output:
+
+    0 2
+    0 3
+    2 3
+
+### `03_rabin_karp.cpp`
+
+Input:
+
+    ababa
+    ba
+
+Output:
+
+    1 3
+
+### `04_distinct_substrings.cpp`
+
+Input:
+
+    aba
+
+Output:
+
+    5
